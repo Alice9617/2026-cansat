@@ -5,8 +5,9 @@ logger.setLevel(logging.DEBUG)
 
 #ファイルへの出力設定
 handler=logging.FileHandler(
-    "system.log",
-    encoding="utf-8"
+    filename='system.log',
+    encoding='utf-8',
+    mode='a'
 )
 
 #表示形式の設定
